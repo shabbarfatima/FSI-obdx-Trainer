@@ -1,0 +1,12 @@
+# Secrets - never commit
+.streamlit/secrets.toml
+.env
+
+# Local-only files
+db_old_embedding001/
+embed_log.txt
+__pycache__/
+*.pyc
+
+# Source PDFs are only needed to rebuild db/, not to run the app
+data/

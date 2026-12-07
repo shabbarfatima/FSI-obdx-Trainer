@@ -1,0 +1,7 @@
+how to create a new customized widget?
+How to add a dictionary array to an existing service for custom fields addition?
+how to setup android workspace?
+how to add new cordova plugin in android?
+how to setup local OHS?
+how to register new ui component in db?
+how to enable ssl pinning in android?
